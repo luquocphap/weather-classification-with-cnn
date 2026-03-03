@@ -59,7 +59,7 @@ Notebook `Weather_Classification_on_Pretrained_Models.ipynb` được thực thi
 
 ---
 
-## 🛠 Hướng dẫn sử dụng
+## Hướng dẫn sử dụng
 Để chạy trực tiếp mã nguồn trong Notebook này, hãy làm theo các bước sau:
 
 1. Môi trường đề xuất: **Google Colab** hoặc Jupyter Notebook cục bộ có hỗ trợ GPU.
